@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Invitation Link Generator · Kanika Kapoor Live</title>
+<style>
+  :root { --gold:#d4af6a; --gold-l:#f4e2b0; --bg:#0b0709; --card:#160c11; --line:rgba(212,175,106,.3); --muted:rgba(241,232,216,.65); }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:#f1e8d8; font:15px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width:920px; margin:0 auto; padding:2rem 1.2rem 4rem; }
+  h1 { font-family:Georgia,serif; color:var(--gold-l); font-weight:600; letter-spacing:.04em; margin:0 0 .3rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  label { display:block; font-size:.72rem; letter-spacing:.2em; text-transform:uppercase; color:var(--gold); margin:1.2rem 0 .4rem; }
+  input, textarea { width:100%; padding:.8rem 1rem; background:var(--card); color:#f1e8d8; border:1px solid var(--line); border-radius:8px; font:inherit; }
+  textarea { min-height:180px; resize:vertical; }
+  .row { display:flex; flex-wrap:wrap; gap:.7rem; margin-top:1.2rem; }
+  button { padding:.75rem 1.3rem; border-radius:99px; border:1px solid var(--gold); background:transparent; color:var(--gold-l); cursor:pointer; font:inherit; font-weight:600; letter-spacing:.05em; }
+  button.primary { background:linear-gradient(120deg,#a8792f,#f3dc9f 45%,#b8893f); color:#1a0d05; border:0; }
+  .hint { color:var(--muted); font-size:.85rem; margin:.4rem 0 0; }
+  table { width:100%; border-collapse:collapse; margin-top:2rem; }
+  th, td { text-align:left; padding:.7rem .6rem; border-bottom:1px solid rgba(212,175,106,.15); vertical-align:top; }
+  th { font-size:.7rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); }
+  td.link { word-break:break-all; font-size:.85rem; color:var(--muted); }
+  td.act { white-space:nowrap; }
+  td.act button, td.act a { padding:.35rem .8rem; font-size:.78rem; margin:0 .2rem .3rem 0; display:inline-block; text-decoration:none; border-radius:99px; border:1px solid var(--line); color:var(--gold-l); }
+  .count { margin-top:1.4rem; color:var(--gold-l); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Invitation Link Generator</h1>
+  <p class="sub">Paste guest names (one per line) and get a personalised link for each. Everything runs in your browser; no names are sent anywhere.</p>
+
+  <label for="base">Invitation page URL</label>
+  <input id="base" value="https://YOUR-DOMAIN.com/" spellcheck="false">
+  <p class="hint">Your live address, e.g. https://invite.ojasoccasion.com/ or https://yourdomain.com/invite.html</p>
+
+  <label for="names">Guest names</label>
+  <textarea id="names" placeholder="Mr Piyush&#10;Mr Amit&#10;Ms Neha&#10;Dr. Ritu Sharma & Family"></textarea>
+  <p class="hint">Tip: you can paste a column straight from Excel or Google Sheets.</p>
+
+  <label for="msg">WhatsApp message (optional)</label>
+  <textarea id="msg" style="min-height:90px">Dear {name}, you are cordially invited to Kanika Kapoor Live in Concert on Saturday, 26 December 2026 at India Expo Centre & Mart, Greater Noida. Open your personal invitation: {link}</textarea>
+  <p class="hint">{name} and {link} are filled in for each guest.</p>
+
+  <div class="row">
+    <button class="primary" id="go">Generate links</button>
+    <button id="csv">Download CSV</button>
+    <button id="copyAll">Copy all links</button>
+  </div>
+
+  <p class="count" id="count"></p>
+  <table id="out" hidden>
+    <thead><tr><th>#</th><th>Guest</th><th>Personal link</th><th></th></tr></thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<script>
+(function () {
+  var rows = [];
+  var $ = function (id) { return document.getElementById(id); };
+
+  function baseUrl() {
+    var b = $("base").value.trim() || "https://YOUR-DOMAIN.com/";
+    if (!/^https?:\/\//i.test(b)) b = "https://" + b;
+    return b.replace(/[?#].*$/, "");
+  }
+  function linkFor(name) { return baseUrl() + "?to=" + encodeURIComponent(name); }
+
+  function generate() {
+    var names = $("names").value.split(/\r?\n/).map(function (n) { return n.replace(/\s+/g, " ").trim(); }).filter(Boolean);
+    var seen = {};
+    rows = names.filter(function (n) { var k = n.toLowerCase(); if (seen[k]) return false; seen[k] = 1; return true; })
+                .map(function (n) { return { name: n, link: linkFor(n) }; });
+    var tb = document.querySelector("#out tbody");
+    tb.textContent = "";
+    rows.forEach(function (r, i) {
+      var tr = document.createElement("tr");
+      var msg = $("msg").value.replace(/\{name\}/g, r.name).replace(/\{link\}/g, r.link);
+      [String(i + 1), r.name].forEach(function (t) { var td = document.createElement("td"); td.textContent = t; tr.appendChild(td); });
+      var tdl = document.createElement("td"); tdl.className = "link"; tdl.textContent = r.link; tr.appendChild(tdl);
+      var tda = document.createElement("td"); tda.className = "act";
+      var c = document.createElement("button"); c.textContent = "Copy"; c.onclick = function () { copy(r.link, c); };
+      var o = document.createElement("a"); o.textContent = "Open"; o.href = r.link; o.target = "_blank"; o.rel = "noopener";
+      var w = document.createElement("a"); w.textContent = "WhatsApp"; w.href = "https://wa.me/?text=" + encodeURIComponent(msg); w.target = "_blank"; w.rel = "noopener";
+      tda.appendChild(c); tda.appendChild(o); tda.appendChild(w); tr.appendChild(tda);
+      tb.appendChild(tr);
+    });
+    $("out").hidden = !rows.length;
+    $("count").textContent = rows.length ? rows.length + " personalised link" + (rows.length > 1 ? "s" : "") + " ready." : "Add at least one name.";
+  }
+
+  function copy(text, btn) {
+    var done = function () { if (btn) { var t = btn.textContent; btn.textContent = "Copied ✓"; setTimeout(function () { btn.textContent = t; }, 1400); } };
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback() { var ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); done(); }
+  }
+
+  $("go").onclick = generate;
+  $("copyAll").onclick = function () { if (!rows.length) generate(); copy(rows.map(function (r) { return r.name + "\t" + r.link; }).join("\n"), $("copyAll")); };
+  $("csv").onclick = function () {
+    if (!rows.length) generate();
+    var q = function (s) { s = String(s); if (/^[=+\-@]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; };
+    var csv = "﻿Guest,Link,WhatsApp message\n" + rows.map(function (r) {
+      return [r.name, r.link, $("msg").value.replace(/\{name\}/g, r.name).replace(/\{link\}/g, r.link)].map(q).join(",");
+    }).join("\n");
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+    a.download = "invitation-links.csv"; document.body.appendChild(a); a.click(); a.remove();
+  };
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>An Exclusive Invitation · Kanika Kapoor Live in Concert · 26 Dec 2026</title>
+  <meta name="description" content="Your personal invitation to Kanika Kapoor Live in Concert with DJ Sazi — Saturday Night, 26 December 2026, from 5 PM at India Expo Centre &amp; Mart, Greater Noida. Organised by Treat N Greet Hospitalities in association with Ojas Occasion.">
+  <meta name="theme-color" content="#07060a">
+
+  <!-- Social sharing preview (WhatsApp, Facebook, LinkedIn, X).
+       Replace YOUR-DOMAIN.com with your real domain after deploying:
+       previews need absolute URLs. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Treat N Greet Hospitalities">
+  <meta property="og:title" content="You're Invited · Kanika Kapoor Live in Concert">
+  <meta property="og:description" content="An exclusive evening of music, energy and celebration. 26 December 2026 · India Expo Centre &amp; Mart, Greater Noida.">
+  <meta property="og:image" content="https://YOUR-DOMAIN.com/assets/images/og-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://YOUR-DOMAIN.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="You're Invited · Kanika Kapoor Live in Concert">
+  <meta name="twitter:description" content="26 December 2026 · India Expo Centre &amp; Mart, Greater Noida.">
+  <meta name="twitter:image" content="https://YOUR-DOMAIN.com/assets/images/og-share.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/images/kanika-black-2.jpg">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "name": "Kanika Kapoor Live in Concert",
+    "startDate": "2026-12-26",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "India Expo Centre & Mart",
+      "address": { "@type": "PostalAddress", "addressLocality": "Greater Noida", "addressRegion": "Uttar Pradesh", "addressCountry": "IN" }
+    },
+    "performer": [
+      { "@type": "Person", "name": "Kanika Kapoor" },
+      { "@type": "Person", "name": "DJ Sazi" }
+    ],
+    "organizer": { "@type": "Organization", "name": "Treat N Greet Hospitalities Pvt. Ltd." }
+  }
+  </script>
+</head>
+<body class="is-locked">
+
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       SECTION 1 · CINEMATIC OPENING SCREEN
+       ========================================================= -->
+  <section id="intro" class="intro" aria-label="Invitation envelope">
+    <div class="beams" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="intro__artists" aria-hidden="true">
+      <img class="intro__artist intro__artist--left" data-asset="intro.left" alt="">
+      <img class="intro__artist intro__artist--right" data-asset="intro.right" alt="">
+    </div>
+    <div class="intro__haze" aria-hidden="true"></div>
+
+    <div class="intro__inner">
+      <div class="intro__heading">
+        <p class="intro__for" id="introFor">An Exclusive Invitation For</p>
+        <h1 class="intro__name" id="introName"><span data-guest-or-default>You're Invited!</span></h1>
+      </div>
+
+      <div class="envelope" id="envelope" aria-hidden="true">
+       <div class="envelope__float">
+        <div class="envelope__back"></div>
+        <div class="envelope__card">
+          <span class="envelope__card-kicker">Admit One · VIP</span>
+          <span class="envelope__card-title">Kanika Kapoor</span>
+          <span class="envelope__card-sub">Live in Concert</span>
+          <span class="envelope__card-feat">ft. DJ Sazi</span>
+          <span class="envelope__card-date">Saturday Night<br>26 December</span>
+        </div>
+        <svg class="envelope__pocket" viewBox="0 0 150 100" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="envPocket" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#5a1222"/><stop offset=".75" stop-color="#3a0915"/></linearGradient>
+            <linearGradient id="envFlap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b1427"/><stop offset="1" stop-color="#43101c"/></linearGradient>
+          </defs>
+          <path d="M0 0 L75 62 L150 0 L150 100 L0 100 Z" fill="url(#envPocket)"/>
+          <path d="M0 0 L75 62 L150 0" fill="none" stroke="rgba(212,175,106,.45)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <svg class="envelope__flap" viewBox="0 0 150 62" preserveAspectRatio="none">
+          <path d="M0 0 H150 L75 62 Z" fill="url(#envFlap)"/>
+          <path d="M0 0 L75 62 L150 0" fill="none" stroke="rgba(212,175,106,.55)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <div class="envelope__seal"><span>KK</span></div>
+       </div>
+      </div>
+
+      <button class="btn btn--gold btn--pulse" id="openBtn" type="button">
+        <span>Open Your Invitation</span>
+      </button>
+      <p class="intro__hint">Best experienced with sound on <span aria-hidden="true">♪</span></p>
+
+      <div class="intro__brands">
+        <div class="intro__org">
+          <div class="intro__org-item">
+            <span class="intro__org-label">Organised by</span>
+            <img data-asset="logos.organiser" alt="Treat N Greet Hospitalities logo">
+            <span class="intro__org-name">Treat N Greet Hospitalities</span>
+          </div>
+          <span class="intro__org-sep" aria-hidden="true"></span>
+          <div class="intro__org-item">
+            <span class="intro__org-label">In association with</span>
+            <img data-asset="logos.associate" alt="Ojas Occasion logo">
+            <span class="intro__org-name">Ojas Occasion</span>
+          </div>
+        </div>
+        <div class="intro__sponsors" id="introSponsors"><!-- built from config --></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MAIN INVITATION
+       ========================================================= -->
+  <main id="main" class="main" aria-hidden="true">
+    <div class="progress" id="progress" aria-hidden="true"></div>
+
+    <!-- SECTION 2 · MAIN REVEAL -->
+    <section class="hero" id="hero" aria-label="Kanika Kapoor Live in Concert">
+      <div class="hero__media">
+        <img data-asset="kanika.hero" alt="Kanika Kapoor" class="hero__img" fetchpriority="high">
+      </div>
+      <div class="beams beams--hero" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="hero__guest reveal">For <strong data-guest-or-honoured>our Honoured Guest</strong></p>
+        <h2 class="hero__title reveal">
+          <span class="hero__line">Kanika</span>
+          <span class="hero__line">Kapoor</span>
+        </h2>
+        <p class="hero__live reveal">Live in Concert</p>
+        <div class="rule reveal" aria-hidden="true"><i></i><b>✦</b><i></i></div>
+        <p class="hero__date reveal"><span class="hero__day">Saturday Night</span>26 December</p>
+        <p class="hero__venue reveal">India Expo Centre &amp; Mart<br><span>Greater Noida</span></p>
+        <div class="hero__feat reveal">
+          <span class="hero__feat-kicker">Also Featuring</span>
+          <span class="hero__feat-name">DJ Sazi</span>
+          <span class="hero__feat-role">Opening Act</span>
+        </div>
+      </div>
+
+      <a href="#letter" class="scroll-cue" aria-label="Scroll to your invitation"><span></span></a>
+    </section>
+
+    <!-- Personal letter -->
+    <section class="letter" id="letter">
+      <div class="letter__inner">
+        <p class="kicker reveal">A Personal Invitation</p>
+        <p class="letter__dear reveal">Dear <span data-guest-or-honoured>Honoured Guest</span>,</p>
+        <blockquote class="letter__quote reveal">
+          Some nights are unforgettable.<br>
+          <em>Some melodies stay with you forever.</em>
+        </blockquote>
+        <p class="letter__body reveal">
+          We cordially invite you to experience an extraordinary evening of music, energy and celebration with
+          <strong>Kanika Kapoor Live in Concert</strong>.
+        </p>
+        <p class="letter__sign reveal">— Treat N Greet Hospitalities <span>in association with</span> Ojas Occasion</p>
+      </div>
+    </section>
+
+    <!-- SECTION 4 · VIDEO EXPERIENCE -->
+    <section class="reels" id="reels" aria-label="Concert videos">
+      <div class="section-head">
+        <p class="kicker reveal">Feel It Before It Begins</p>
+        <h2 class="section-title reveal">The Night in Motion</h2>
+        <p class="section-sub reveal">Tap the sound icon on a reel to hear it. Your background music pauses while you watch.</p>
+      </div>
+      <div class="reels__grid" id="reelsGrid"><!-- built from config --></div>
+    </section>
+
+    <!-- SECTION 5 · ARTISTS -->
+    <section class="artists" id="artists" aria-label="Artists">
+      <article class="act act--sazi">
+        <div class="act__media reveal">
+          <div class="slideshow" data-gallery="djSazi.gallery" data-alt="DJ Sazi"></div>
+          <span class="act__num" aria-hidden="true">01</span>
+        </div>
+        <div class="act__text">
+          <p class="kicker reveal">Opening Act</p>
+          <h2 class="act__name reveal">DJ Sazi</h2>
+          <p class="act__desc reveal">The night opens with DJ Sazi on the decks, setting the pulse and lighting up the floor for the headline performance.</p>
+          <div class="act__tags reveal"><span>Opening Set</span><span>Bollywood · Dance</span></div>
+          <a class="insta reveal" data-insta="djSazi" href="https://www.instagram.com/djsazii/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg><span>@djsazii</span></a>
+        </div>
+      </article>
+
+      <div class="interlude" aria-hidden="true">
+        <img data-asset="kanika.live" alt="" loading="lazy">
+        <p class="interlude__text reveal">One Night. One Stage.</p>
+      </div>
+
+      <article class="act act--kanika">
+        <div class="act__media reveal">
+          <div class="slideshow" data-gallery="kanika.gallery" data-alt="Kanika Kapoor"></div>
+          <span class="act__num" aria-hidden="true">02</span>
+        </div>
+        <div class="act__text">
+          <p class="kicker reveal">Live Performance</p>
+          <h2 class="act__name reveal">Kanika Kapoor</h2>
+          <p class="act__desc reveal">The voice behind some of Bollywood's biggest dance-floor anthems, performing live on stage in Greater Noida for one unforgettable night.</p>
+          <div class="act__tags reveal"><span>Headline Act</span><span>Live Vocals</span></div>
+          <a class="insta reveal" data-insta="kanika" href="https://www.instagram.com/kanik4kapoor/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg><span>@kanik4kapoor</span></a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Poster -->
+    <section class="poster" id="poster" aria-label="Official poster">
+      <div class="section-head">
+        <p class="kicker reveal">The Official Poster</p>
+        <h2 class="section-title reveal">One Night. One Stage.</h2>
+      </div>
+      <figure class="banner reveal">
+        <img data-asset="banner" alt="Kanika Kapoor live in Greater Noida, also featuring DJ Sazi — India Expo Centre &amp; Mart" loading="lazy">
+      </figure>
+    </section>
+
+    <!-- SECTION 6 · EVENT INFORMATION -->
+    <section class="details" id="details" aria-label="Event details">
+      <div class="section-head">
+        <p class="kicker reveal">Save the Date</p>
+        <h2 class="section-title reveal">The Details</h2>
+      </div>
+
+      <div class="details__grid">
+        <div class="info reveal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+          <p class="info__label">Date</p>
+          <p class="info__value info__value--date" data-text="event.dateLabel">Saturday Night
+26 December</p>
+          <p class="info__note" data-text="event.timeNote"></p>
+        </div>
+        <div class="info reveal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <p class="info__label">Venue</p>
+          <p class="info__value">India Expo Centre &amp; Mart</p>
+          <p class="info__note">Greater Noida, Uttar Pradesh</p>
+        </div>
+        <div class="info reveal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9l5-3v15M10 21V4l9 4v13M13 10h3M13 14h3"/></svg>
+          <p class="info__label">City</p>
+          <p class="info__value">Delhi NCR</p>
+          <p class="info__note">Live on stage</p>
+        </div>
+      </div>
+
+      <div class="map reveal">
+        <div class="map__frame" id="mapFrame">
+          <button class="map__load" type="button" id="mapLoad">
+            <span>Show venue map</span>
+          </button>
+        </div>
+        <div class="map__actions">
+          <a class="btn btn--gold" id="directionsBtn" href="#" target="_blank" rel="noopener">Get Directions</a>
+          <button class="btn btn--ghost" id="calendarBtn" type="button">Add to Calendar</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7 · RSVP -->
+    <section class="rsvp" id="rsvp" aria-label="RSVP">
+      <div class="rsvp__card reveal">
+        <h2 class="section-title">Reserve Your Seat</h2>
+        <div class="rsvp__when">
+          <span class="rsvp__when-date">Saturday Night<br>26 December</span>
+          <span class="rsvp__when-dot" aria-hidden="true">✦</span>
+          <span class="rsvp__when-time">Starts from 5 PM onwards</span>
+        </div>
+        <p class="rsvp__text">We would be delighted to have you join us for an unforgettable evening.</p>
+
+        <form class="rsvp__form" id="rsvpForm" novalidate>
+          <p class="rsvp__as" id="rsvpAs">Responding as <strong data-guest-or-honoured></strong></p>
+          <label class="rsvp__field" id="rsvpNameField" hidden>
+            <span>Your name</span>
+            <input type="text" id="rsvpName" name="name" maxlength="60" autocomplete="name" placeholder="e.g. Mr Amit Sharma">
+          </label>
+          <p class="rsvp__error" id="rsvpError" role="alert" hidden></p>
+          <div class="rsvp__buttons">
+            <button class="btn btn--gold" type="submit" data-answer="yes">Yes, I'll Be There</button>
+            <button class="btn btn--ghost" type="submit" data-answer="no">Unable to Attend</button>
+          </div>
+        </form>
+
+        <div class="rsvp__done" id="rsvpDone" hidden aria-live="polite">
+          <div class="rsvp__icon" aria-hidden="true">✦</div>
+          <h3 id="rsvpDoneTitle"></h3>
+          <p id="rsvpDoneText"></p>
+          <p class="rsvp__preview" id="rsvpPreview" hidden>Preview mode: this response was <strong>not</strong> recorded. The organiser hasn't connected RSVP storage yet.</p>
+          <button class="link-btn" type="button" id="rsvpChange">Change my response</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8 · ORGANISER BRANDING -->
+    <footer class="footer" id="footer">
+      <div class="brands">
+        <div class="brand reveal">
+          <p class="kicker">Organised by</p>
+          <div class="brand__logo"><img data-asset="logos.organiser" alt="Treat N Greet Hospitalities logo" loading="lazy"></div>
+          <p class="brand__name">Treat N Greet Hospitalities Pvt. Ltd.</p>
+          <a class="insta insta--sm" data-insta="organiser" href="https://www.instagram.com/treatngreethospitalitiespvtltd/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg><span>@treatngreethospitalitiespvtltd</span></a>
+        </div>
+        <div class="brands__divider" aria-hidden="true"></div>
+        <div class="brand reveal">
+          <p class="kicker">In association with</p>
+          <div class="brand__logo"><img data-asset="logos.associate" alt="Ojas Occasion logo" loading="lazy"></div>
+          <p class="brand__name">Ojas Occasion</p>
+          <a class="insta insta--sm" data-insta="associate" href="https://www.instagram.com/ojasoccasion/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg><span>@ojasoccasion</span></a>
+        </div>
+      </div>
+
+      <div class="partners" id="partners"><!-- built from config --></div>
+
+      <p class="footer__fine">Kanika Kapoor Live in Concert · 26 December 2026 · India Expo Centre &amp; Mart, Greater Noida</p>
+      <p class="footer__fine footer__fine--dim">This invitation is personal to <span data-guest-or-honoured>you</span>.</p>
+      <p class="footer__love">Made with <span class="heart" aria-label="love">♥</span> from <strong>Treat N Greet Hospitalities</strong></p>
+    </footer>
+  </main>
+
+  <!-- SECTION 3 · FLOATING MUSIC CONTROL -->
+  <div class="music" id="music" hidden>
+    <button class="music__toggle" id="musicToggle" type="button" aria-label="Pause music" aria-pressed="true">
+      <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="music__label">Music</span>
+    </button>
+    <label class="music__vol">
+      <span class="sr-only">Volume</span>
+      <input type="range" id="musicVolume" min="0" max="1" step="0.05" value="0.6">
+    </label>
+  </div>
+
+  <audio id="bgAudio" preload="none" loop></audio>
+
+  <noscript>
+    <div class="noscript">
+      <h1>Kanika Kapoor Live in Concert</h1>
+      <p>Saturday, 26 December 2026 · India Expo Centre &amp; Mart, Greater Noida</p>
+      <p>Please enable JavaScript to open your personalised invitation.</p>
+    </div>
+  </noscript>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
