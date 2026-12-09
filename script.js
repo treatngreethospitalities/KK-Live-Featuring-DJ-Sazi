@@ -536,7 +536,8 @@
 
     // Returning visitor
     var prev = store(storeKey);
-    if (prev) { try { var o = JSON.parse(prev); showDone(o.answer, o.recorded, o.name); } catch (e) {} }
+    // Ignore answers saved while RSVP storage wasn't connected (or isn't now)
+    if (prev) { try { var o = JSON.parse(prev); if (o.recorded && endpoint) showDone(o.answer, true, o.name); } catch (e) {} }
 
     $("#rsvpChange").addEventListener("click", function () { done.hidden = true; form.hidden = false; });
 
