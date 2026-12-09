@@ -115,7 +115,7 @@ window.INVITE_CONFIG = {
      "RSVP setup"). While this is empty the page runs in PREVIEW
      mode and clearly tells the guest that nothing was recorded. */
   rsvp: {
-    endpoint: ""
+    endpoint: "https://script.google.com/macros/s/AKfycbzse6DqZsKhVaFwd-LAgHXR5tddX8OT5t7rsXR2YXu_94yWLiDS2EkleiBIROS9ETyP/exec"
   },
 
   /* ---------- Music ---------- */
