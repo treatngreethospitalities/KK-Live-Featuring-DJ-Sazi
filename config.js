@@ -18,9 +18,9 @@ window.INVITE_CONFIG = {
     artist: "Kanika Kapoor",
     title: "Kanika Kapoor Live in Concert",
     openingAct: "DJ Sazi",
-    dateISO: "2026-12-26",                       // used for the calendar file
-    dateLabel: "Saturday Night\n26 December",   // \n = new line
-    dateShort: "26 December 2026",
+    dateISO: "2027-01-15",                       // used for the calendar file
+    dateLabel: "Friday Night\n15 January",   // \n = new line
+    dateShort: "15 January 2027",
     venueName: "India Expo Centre & Mart",
     venueArea: "Greater Noida, Uttar Pradesh",
     city: "Delhi NCR",
@@ -105,8 +105,10 @@ window.INVITE_CONFIG = {
     partners: [
       { label: "Beverage Partner",   name: "Kingfisher Ultra Premium Soda", logo: "assets/logos/partner-kingfisher-ultra.png" },
       { label: "Finance Partner",    name: "Omkaar Finmax Pvt. Ltd.",       logo: "assets/logos/partner-omkaar-finmax.png" },
+      { label: "Education Partner",  name: "Ducat School of AI",            logo: "assets/logos/partner-ducat.png" },
+      { label: "Fashion Partner",    name: "Ptraani by Nupur",              logo: "assets/logos/partner-ptraani.png" },
       { label: "Healthcare Partner", name: "SPES Super Specialty Hospital", logo: "assets/logos/partner-spes-hospital.png" },
-      { label: "Fashion Partner",    name: "Ptraani by Nupur",              logo: "assets/logos/partner-ptraani.png" }
+      { label: "Radio Partner",      name: "Red FM 93.5",                   logo: "assets/logos/partner-red-fm.png" }
     ]
   },
 
@@ -115,7 +117,7 @@ window.INVITE_CONFIG = {
      "RSVP setup"). While this is empty the page runs in PREVIEW
      mode and clearly tells the guest that nothing was recorded. */
   rsvp: {
-    endpoint: "https://script.google.com/macros/s/AKfycbxYjRlQmlFKq6gy2oPiRZGp03JDv5x8SEXLaIJAsa6lXvVwihK6Bc5pCgq96XTJb6jy/exec"
+    endpoint: "https://script.google.com/macros/s/AKfycbxsWD7Yg03DsS_GGAzCvQorbPWPnV1KnmhIZI5dbH-vO8jHE4dKZ80J2ucsipaRLB6K/exec"
   },
 
   /* ---------- Music ---------- */

@@ -483,8 +483,8 @@
     var cal = $("#calendarBtn");
     if (cal) cal.addEventListener("click", function () {
       var E = CFG.event || {};
-      var d = (E.dateISO || "2026-12-26").replace(/-/g, "");
-      var next = new Date((E.dateISO || "2026-12-26") + "T00:00:00Z"); next.setUTCDate(next.getUTCDate() + 1);
+      var d = (E.dateISO || "2027-01-15").replace(/-/g, "");
+      var next = new Date((E.dateISO || "2027-01-15") + "T00:00:00Z"); next.setUTCDate(next.getUTCDate() + 1);
       var d2 = next.toISOString().slice(0, 10).replace(/-/g, "");
       var esc = function (s) { return String(s || "").replace(/([,;\\])/g, "\\$1"); };
       var ics = [
@@ -500,7 +500,7 @@
       ].join("\r\n");
       var blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
       var a = document.createElement("a");
-      a.href = URL.createObjectURL(blob); a.download = "Kanika-Kapoor-Live-26-Dec-2026.ics";
+      a.href = URL.createObjectURL(blob); a.download = "Kanika-Kapoor-Live-15-Jan-2027.ics";
       document.body.appendChild(a); a.click();
       setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
     });
@@ -528,7 +528,7 @@
         ? "Wonderful" + (name ? ", " + name : "") + "!"
         : "We'll miss you" + (name ? ", " + name : "");
       $("#rsvpDoneText").textContent = answer === "yes"
-        ? "Your seat is reserved for Saturday Night, 26 December, starting from 5 PM onwards. We look forward to celebrating with you at India Expo Centre & Mart."
+        ? "Your seat is reserved for Friday Night, 15 January, starting from 5 PM onwards. We look forward to celebrating with you at India Expo Centre & Mart."
         : "Thank you for letting us know. We hope to welcome you at a future celebration.";
       $("#rsvpPreview").hidden = recorded;
       form.hidden = true; done.hidden = false;
@@ -536,8 +536,7 @@
 
     // Returning visitor
     var prev = store(storeKey);
-    // Ignore answers saved while RSVP storage wasn't connected (or isn't now)
-    if (prev) { try { var o = JSON.parse(prev); if (o.recorded && endpoint) showDone(o.answer, true, o.name); } catch (e) {} }
+    if (prev) { try { var o = JSON.parse(prev); showDone(o.answer, o.recorded, o.name); } catch (e) {} }
 
     $("#rsvpChange").addEventListener("click", function () { done.hidden = true; form.hidden = false; });
 

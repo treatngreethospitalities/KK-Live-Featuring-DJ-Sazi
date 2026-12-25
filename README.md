@@ -120,7 +120,7 @@ Put the new file in the right `assets/` subfolder and change its path in `config
 - **Opening screen:** spotlight beams, gold dust, the guest's name and a wax-sealed envelope. **Open Your Invitation** opens the flap, slides out the ticket and reveals the invitation.
 - **Music** starts on that click, which browsers allow because it follows a real tap or click. It never autoplays before the guest interacts. The floating control offers play/pause and volume. Music pauses when the tab is hidden and resumes when the guest returns. *(iPhones ignore volume sliders by design; guests there use the phone's volume buttons.)*
 - **Videos** load only when scrolled near, play **muted** while on screen, and pause when off screen. Tapping the speaker icon turns on that video's sound, mutes the other video and pauses the background music. Muting it again resumes the music.
-- **Map** loads only when the guest scrolls to it. **Get Directions** opens the Google link you shared. **Add to Calendar** downloads an all-day calendar entry for 26 Dec 2026.
+- **Map** loads only when the guest scrolls to it. **Get Directions** opens the Google link you shared. **Add to Calendar** downloads an all-day calendar entry for 15 Jan 2027.
 - Respects the phone's **Reduce Motion** setting; animations are toned down for guests who use it.
 
 ## 6. Testing done
